@@ -1,5 +1,5 @@
-<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>KeyCert | hostlocal - v3.0.1</title><meta name="description" content="Documentation for hostlocal"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
-<div class="tsd-toolbar-contents container"><a href="../index.html" class="title">hostlocal - v3.0.1</a>
+<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>KeyCert | hostlocal - v3.0.3</title><meta name="description" content="Documentation for hostlocal"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<div class="tsd-toolbar-contents container"><a href="../index.html" class="title">hostlocal - v3.0.3</a>
 <div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
 <ul role="listbox" id="tsd-search-results"></ul>
 <div id="tsd-search-status" aria-live="polite" aria-atomic="true">
@@ -16,7 +16,7 @@
 </div></section>
 <div class="tsd-signature"><span class="tsd-signature-keyword">interface</span> <span class="tsd-kind-interface">KeyCert</span> <span class="tsd-signature-symbol">{</span><br/>    <a class="tsd-kind-property" href="#ca">ca</a><span class="tsd-signature-symbol">:</span> <a href="" class="tsd-signature-type tsd-kind-interface">KeyCert</a> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#cert">cert</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-keyword">get</span> <a class="tsd-kind-get-signature" href="#certfilecertfile">certFile</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-keyword">get</span> <a class="tsd-kind-get-signature" href="#chainchain">chain</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#delete-1">delete</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">opts</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Required</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">CommonCertOptions</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">log</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Logger</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-keyword">get</span> <a class="tsd-kind-get-signature" href="#issuerissuer">issuer</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-keyword">get</span> <a class="tsd-kind-get-signature" href="#keykey">key</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-keyword">get</span> <a class="tsd-kind-get-signature" href="#keyfilekeyfile">keyFile</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#name">name</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-keyword">get</span> <a class="tsd-kind-get-signature" href="#notafternotafter">notAfter</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Date</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-keyword">get</span> <a class="tsd-kind-get-signature" href="#notbeforenotbefore">notBefore</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Date</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-keyword">get</span> <a class="tsd-kind-get-signature" href="#publickeypublickey">publicKey</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">PublicKey</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-keyword">get</span> <a class="tsd-kind-get-signature" href="#sansan">san</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">SAN</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-keyword">get</span> <a class="tsd-kind-get-signature" href="#serialserial">serial</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-keyword">get</span> <a class="tsd-kind-get-signature" href="#subjectsubject">subject</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#subltekey">sublteKey</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">CryptoKey</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#verify-1">verify</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#write-1">write</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">opts</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">RequiredCommonCertOptions</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">log</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Logger</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:12</li></ul></aside>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:12</li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -56,22 +56,22 @@
 <h3 class="tsd-anchor-link" id="ca"><code class="tsd-tag">Readonly</code><span>ca</span><a href="#ca" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">ca</span><span class="tsd-signature-symbol">:</span> <a href="" class="tsd-signature-type tsd-kind-interface">KeyCert</a> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:14</li></ul></aside></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:14</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="cert"><code class="tsd-tag">Readonly</code><span>cert</span><a href="#cert" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">cert</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:15</li></ul></aside></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:15</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="name"><code class="tsd-tag">Readonly</code><span>name</span><a href="#name" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">name</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:17</li></ul></aside></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:17</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="subltekey"><code class="tsd-tag">Readonly</code><span>sublte<wbr/>Key</span><a href="#subltekey" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">sublteKey</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">CryptoKey</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:16</li></ul></aside></section></section></details>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:16</li></ul></aside></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Accessors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="accessors-1">Accessors<a href="#accessors-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -86,7 +86,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The filename, or undefined if unknown.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:46</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:46</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="chain"><span>chain</span><a href="#chain" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -98,7 +98,7 @@ adding the CA cert if there is a CA.</p>
 </div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:23</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:23</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="issuer"><span>issuer</span><a href="#issuer" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -110,7 +110,7 @@ adding the CA cert if there is a CA.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>A string of the form '/C=US'.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:52</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:52</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="key"><span>key</span><a href="#key" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -124,7 +124,7 @@ the empty string.</p>
 a key.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:40</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:40</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="keyfile"><span>key<wbr/>File</span><a href="#keyfile" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -139,7 +139,7 @@ procedure runs.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>If known, the filename, otherwise undefined.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:32</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:32</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="notafter"><span>not<wbr/>After</span><a href="#notafter" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -151,7 +151,7 @@ procedure runs.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Date</span></h4><p>Date constructed from X509.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:58</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:58</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="notbefore"><span>not<wbr/>Before</span><a href="#notbefore" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -163,7 +163,7 @@ procedure runs.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Date</span></h4><p>Date constructed from X509.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:64</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:64</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="publickey"><span>public<wbr/>Key</span><a href="#publickey" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -174,7 +174,7 @@ procedure runs.</p>
 </div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">PublicKey</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:68</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:68</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="san"><span>san</span><a href="#san" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -186,7 +186,7 @@ procedure runs.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">SAN</span><span class="tsd-signature-symbol">[]</span></h4><p>Array of {dns: 'hostname'} or {ip: 'address'} objects.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:74</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:74</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="serial"><span>serial</span><a href="#serial" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -198,7 +198,7 @@ procedure runs.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>Hex string.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:80</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:80</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="subject"><span>subject</span><a href="#subject" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -210,7 +210,7 @@ procedure runs.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>String of the form '/CN=localhost'.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:86</li></ul></aside></div></li></ul></section></section></details>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:86</li></ul></aside></div></li></ul></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -234,7 +234,7 @@ procedure runs.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></h4><p>Promise that completes when done deleting.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:121</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:121</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="verify"><span>verify</span><a href="#verify" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -246,7 +246,7 @@ procedure runs.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">&gt;</span></h4><p>True if valid.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:135</li></ul></aside></div></li></ul></section>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:135</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-external">
 <h3 class="tsd-anchor-link" id="write"><span>write</span><a href="#write" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-external">
@@ -267,7 +267,7 @@ procedure runs.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></h4><p>Promise that completes when writing is done.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.2/node_modules/@cto.af/ca/lib/cert.d.ts:129</li></ul></aside></div></li></ul></section></section></details></div>
+<li>Defined in node_modules/.pnpm/@cto.af+ca@4.0.4_@peculiar+asn1-schema@3.1.0_asn1js@4.1.0__asn1js@4.1.0/node_modules/@cto.af/ca/lib/cert.d.ts:129</li></ul></aside></div></li></ul></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
@@ -291,7 +291,7 @@ procedure runs.</p>
 <div><a href="#delete" class="tsd-is-external"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>delete</span></a><a href="#verify" class="tsd-is-external"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>verify</span></a><a href="#write" class="tsd-is-external"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>write</span></a></div></details></div></details></div>
 <div class="site-menu">
 <nav id="tsd-sidebar-links" class="tsd-navigation"><a href="https://github.com/hildjj/hostlocal/">GitHub</a><a href="http://hildjj.github.io/hostlocal/">Documentation</a></nav>
-<nav class="tsd-navigation"><a href="../modules.html">hostlocal - v3.0.1</a>
+<nav class="tsd-navigation"><a href="../modules.html">hostlocal - v3.0.3</a>
 <ul class="tsd-small-nested-navigation" id="tsd-nav-container">
 <li>Loading...</li></ul></nav></div></div></div><footer>
 <p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer>
