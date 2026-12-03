@@ -2,4 +2,4 @@
 // Do not modify by hand.
 
 export const name = 'hostlocal';
-export const version = '3.0.2';
+export const version = '3.0.3';
